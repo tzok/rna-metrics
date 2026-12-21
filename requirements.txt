@@ -1,5 +1,5 @@
 numpy==2.5.5
-biopython==1.88
+biopython==1.89
 beautifulsoup4==4.15.0
 requests==2.34.2
 rnapolis==0.20.0
